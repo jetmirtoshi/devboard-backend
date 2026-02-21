@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/devboard
+    username: devboard
+    password: devboard123
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  application:
+    name: devboard-backend
+
+server:
+  port: 8080
+
+
+jwt:
+  secret: devboard-secret-key-must-be-at-least-32-characters-long
+  expiration: 86400000
